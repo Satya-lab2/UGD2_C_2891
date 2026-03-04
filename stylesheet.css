@@ -201,6 +201,9 @@ html, body {
     transform: translateY(-6px);
 }
 
+.skill-item i {
+    font-size: 50px;
+}
 /* ================= PORTFOLIO ================= */
 
 #portfolio {
